@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ishita 💖</title>
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+font-family:Arial,Helvetica,sans-serif;
+}
+.card{
+background:#fff;
+padding:30px;
+border-radius:20px;
+text-align:center;
+max-width:380px;
+width:90%;
+box-shadow:0 20px 40px rgba(0,0,0,.2);
+animation:pop .8s ease;
+}
+@keyframes pop{0%{transform:scale(.85);opacity:0}100%{transform:scale(1);opacity:1}}
+h1{color:#ff4d6d}
+button{
+margin:10px;
+padding:12px 22px;
+border:none;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+}
+.yes{background:#ff4d6d;color:white}
+.no{background:#eee;position:relative}
+</style>
+</head>
+<body>
+
+<div class="card" id="card">
+<h1>Ishita 💖</h1>
+<p>This is our <b>first Valentine</b> and I really want to make it special.<br><br>
+Will you be my Valentine? 💘</p>
+
+<button class="yes" onclick="yes()">YES 💕</button>
+<button class="no" id="n" onmouseover="run()">NO 🙈</button>
+</div>
+
+<script>
+function run(){
+n.style.transform=`translate(${Math.random()*120-60}px,${Math.random()*80-40}px)`
+}
+function yes(){
+card.innerHTML="<h1>Yayyy! 💖</h1><p>Happy First Valentine Ishita 💕<br>You just made me really happy ✨</p>"
+}
+</script>
+
+</body>
+</html>
